@@ -18,6 +18,11 @@
 [![License](https://img.shields.io/badge/license-MIT-2EA043?style=flat-square)](LICENSE)
 [![Format](https://img.shields.io/badge/format-plain%20Markdown-000000?style=flat-square)](#repository-layout)
 
+<br />
+
+[![Download ZIP](https://img.shields.io/badge/⬇%20download-token--saver--pro.zip-6E56CF?style=for-the-badge)](https://github.com/amitsami/token-saver-pro/releases/latest)
+[![Skill file](https://img.shields.io/badge/⬇%20skill%20file-token--saver--pro--SKILL.md-1F6FEB?style=for-the-badge)](https://github.com/amitsami/token-saver-pro/blob/main/token-saver-pro-SKILL.md)
+
 </div>
 
 ---
@@ -29,19 +34,20 @@
 3. [Where the tokens go](#where-the-tokens-go)
 4. [Token savings by task type](#token-savings-by-task-type)
 5. [What it does not change](#what-it-does-not-change)
-6. [Install](#install)
+6. [Download](#download)
+7. [Install](#install)
    - [Terminal install (macOS / Linux)](#terminal-install-macos--linux)
    - [Terminal install (Windows PowerShell)](#terminal-install-windows-powershell)
    - [Terminal install (Windows CMD)](#terminal-install-windows-cmd)
    - [Manual install per app](#manual-install-per-app)
-7. [Use](#use)
-8. [Worked example](#worked-example)
-9. [Measure it yourself](#measure-it-yourself)
-10. [Publish this on GitHub](#publish-this-on-github)
-11. [Repository layout](#repository-layout)
-12. [FAQ](#faq)
-13. [Contributing](#contributing)
-14. [License](#license)
+8. [Use](#use)
+9. [Worked example](#worked-example)
+10. [Measure it yourself](#measure-it-yourself)
+11. [Publish this on GitHub](#publish-this-on-github)
+12. [Repository layout](#repository-layout)
+13. [FAQ](#faq)
+14. [Contributing](#contributing)
+15. [License](#license)
 
 ---
 
@@ -137,6 +143,24 @@ Token Saver Pro makes one trade, and it makes it explicitly:
 Rule 9 exists for this reason: **the cheapest read is still cheaper than a wrong edit.** When the agent is unsure, the file tells it to spend the tokens and read.
 
 ---
+
+## Download
+
+| What you need | How to get it |
+| :--- | :--- |
+| **Everything in one file** | [**token-saver-pro.zip**](https://github.com/amitsami/token-saver-pro/releases/latest) — latest release, one click |
+| **The skill file only** | [token-saver-pro-SKILL.md](https://github.com/amitsami/token-saver-pro/blob/main/token-saver-pro-SKILL.md) → **Download raw file** button, top right |
+| **Direct raw link** | [`token-saver-pro-SKILL.md`](https://raw.githubusercontent.com/amitsami/token-saver-pro/main/token-saver-pro-SKILL.md) — opens as plain text, then Save, or run the `curl` command below |
+| **The whole repository** | [Download ZIP](https://github.com/amitsami/token-saver-pro/archive/refs/heads/main.zip) — branch `main` as a zip |
+
+One command, no token, no login:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/amitsami/token-saver-pro/main/token-saver-pro-SKILL.md \
+  -o token-saver-pro-SKILL.md
+```
+
+<br />
 
 ## Install
 
