@@ -73,7 +73,7 @@ One Markdown file, [`token-saver-pro-SKILL.md`](token-saver-pro-SKILL.md), under
 
 It works in two ways:
 
-1. **As a skill** — in apps that support skills (Claude, this app, and other agents with a skills folder), the file loads when a task is about context, cost or speed.
+1. **As a skill** — in apps that support skills (Claude, Codex, and other agents with a skills folder), the file loads when a task is about context, cost or speed.
 2. **As standing instructions** — pasted into custom instructions, `AGENTS.md`, or a Cursor rule, the agent applies it to every task.
 
 | Rule | What it enforces |
